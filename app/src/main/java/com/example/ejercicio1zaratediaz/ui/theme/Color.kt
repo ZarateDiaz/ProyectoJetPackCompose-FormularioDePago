@@ -1,0 +1,37 @@
+package com.example.ejercicio1zaratediaz.ui.theme
+
+import androidx.compose.ui.graphics.Color
+
+val Purple80 = Color(0xFFD0BCFF)
+val PurpleGrey80 = Color(0xFFCCC2DC)
+val Pink80 = Color(0xFFEFB8C8)
+
+val Purple40 = Color(0xFF6650a4)
+val PurpleGrey40 = Color(0xFF625b71)
+val Pink40 = Color(0xFF7D5260)
+val MyRed= Color(0xFFC62828)
+val MyGreen= Color(0xFF2E7D32)
+val MyBlue=Color(color = 0xFF1565C0)
+val PrimaryPinkBlended = Color(0xFFe4b1cb)
+val PrimaryPinkBlendedDark=Color(0xFFE49DBE)
+val PrimaryPinkBlendedTwo=Color(0xFFA86AB2)
+val PrimaryPinkLight = Color(0xFFd6a0df)
+val PrimaryPink=Color(0xFFd6a0df)
+val PrimaryPinkDark=Color(0xFF78258b)
+val DarkTextColor=Color(0xFF132b4c)
+val DarkPink=Color(0xFF400C2A)
+val GrayPinkTwo=Color(0xFF6C506E)
+val Purple=Color(0xFFC8CEF1)
+val VisaBlue=Color(0xFF1A1F71)
+val MasterCardColor=Color(0xDDC95B11)
+val AmexColor=Color(0xFF0077A6)
+val ButtonColorGray=Color(0xFF7D928D)
+val PurpleLight=Color(0xFFFBECFA)
+val YellowLight=Color(0xFFDACDAF)
+val ColorLight=Color(0xFFF9F2F2)
+val MyPink=Color(0xFFDEA4BA)
+val BlueLight=Color(0xFF9AC8E0)
+val GreenLight=Color(0xFF6FD9B5)
+
+val GrayC2=Color(0xFFC2C2C2)
+val BlueSky =Color(0xFFAACBFF)
